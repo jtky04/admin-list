@@ -1,0 +1,121 @@
+<!-- ОБЯЗАТЕЛЬНЫЙ СКРИПТ TELEGRAM -->
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+<style>
+    body {
+        background-color: #1a1417; 
+        color: #ffffff; 
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        margin: 0;
+        padding: 15px;
+        display: flex;
+        justify-content: center;
+    }
+    
+    .container {
+        width: 100%;
+        max-width: 600px; 
+    }
+
+    /* Приветственный заголовок */
+    .main-title {
+        color: #c71539;
+        text-align: center;
+        font-size: 22px;
+        margin-bottom: 25px;
+    }
+
+    /* Карточки */
+    .card {
+        background-color: #22191d; 
+        border: 1px solid #4a2c35; 
+        border-radius: 15px; 
+        padding: 20px;
+        margin-bottom: 15px; 
+        transition: all 0.2s ease; /* Плавная подсветка */
+    }
+
+    /* Эффект при наведении (для ПК) */
+    .card:hover {
+        background-color: #2d2228;
+        border-color: #7a4555;
+        cursor: pointer;
+    }
+
+    /* Эффект при нажатии (для телефона) */
+    .card:active {
+        background-color: #352930;
+        transform: scale(0.98);
+    }
+
+    /* Эффект закрепленной подсветки (если нажать) */
+    .card.active-card {
+        background-color: #3b2a33;
+        border-color: #ff7eb3;
+    }
+
+    h2 {
+        color: #c71539; 
+        font-size: 20px; 
+        margin-top: 0;
+        margin-bottom: 10px;
+    }
+
+    p {
+        font-size: 16px;
+        line-height: 1.5; 
+        color: #e0e0e0; 
+        margin: 0; 
+    }
+</style>
+
+<div class="container">
+    
+    <div class="main-title">Обязанности администрации флуда</div>
+
+    <!-- Карточка 1 -->
+    <div class="card">
+        <h2>Владелец</h2>
+        <p>Следит за глобальным порядком, решает спорные ситуации, принимает решения по чисткам и глобальным вопросам чата. Раздает ресты.</p>
+    </div>
+
+    <!-- Карточка 2 -->
+    <div class="card">
+        <h2>Совладелец</h2>
+        <p>Помогает владельцу в управлении и курирует работу остальных администраторов.</p>
+    </div>
+
+    <!-- Карточка 3 -->
+    <div class="card">
+        <h2>Админ по чату</h2>
+        <p>Следит за соблюдением правил во флуде, выдает варны, разрешает конфликты и помогает новичкам влиться.</p>
+    </div>
+
+    <!-- Карточка 4 -->
+    <div class="card">
+        <h2>Админ по нью</h2>
+        <p>Принимает заявки. Помогает новичкам влиться: знакомит с правилами чата, подсказывает, как устроено общение, и помогает быстрее адаптироваться в коллективе.</p>
+    </div>
+
+    <!-- Карточка 5 -->
+    <div class="card">
+        <h2>Актив-админ</h2>
+        <p>Занимается созданием актив-постов и интерактивов, поддерживает активность во флуде и стимулирует участие неактивных пользователей.</p>
+    </div>
+
+    <!-- Карточка 6 -->
+    <div class="card">
+        <h2>Монтажер</h2>
+        <p>Занимается созданием видео-контента.</p>
+    </div>
+
+</div>
+
+<!-- Скрипт для закрепления подсветки при клике -->
+<script>
+    document.querySelectorAll('.card').forEach(card => {
+        card.addEventListener('click', () => {
+            card.classList.toggle('active-card');
+        });
+    });
+</script>
